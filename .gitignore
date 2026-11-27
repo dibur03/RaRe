@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.so
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs and checkpoints (local only)
+**/checkpoints/
+**/wandb/
+**/runs/
+**/output/
+*.log
+
+# Secrets
+.env
+.env.*
+*token*
+
+# OV-SGG: do not commit the uncompressed detector JSON (gzip is tracked)
+ms-swift/examples/infer/ov_sgg/data/detections/*.json
+!ms-swift/examples/infer/ov_sgg/data/detections/*.json.gz
+ms-swift/examples/infer/ov_sgg/*.json
+
+# Local test payloads
+ms-swift/examples/infer/test_data/
+
+# Large raw binaries / caches
+*.pt
+*.bin
+.cache/

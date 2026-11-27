@@ -1,0 +1,17 @@
+{
+  "description": "Minimal probe-file shape. Not a full VG150 or PSG set. Copy predicate_probe_templates.json or psg_predicate_probe_templates.json and edit it; see TEMPLATES.md.",
+  "default_templates": [
+    "The subject is {predicate} the object.",
+    "Relationship: the subject is {predicate} the object.",
+    "In this image, the subject is {predicate} the object.",
+    "Scene graph edge: subject — {predicate} — object."
+  ],
+  "templates": {
+    "on": [
+      "The subject is on the object."
+    ],
+    "near": [
+      "The subject is near the object."
+    ]
+  }
+}
